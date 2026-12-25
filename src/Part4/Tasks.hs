@@ -4,8 +4,6 @@ module Part4.Tasks where
 data ReverseList a = REmpty | (ReverseList a) :< a
 infixl 5 :<
 
-list1 = ((REmpty :< 1) :< 2) :< 3
-
 -- Функция-пример, делает из перевёрнутого списка обычный список
 -- Использовать rlistToList в реализации классов запрещено =)
 rlistToList :: ReverseList a -> [a]
